@@ -31,3 +31,12 @@ It supports asynchronous programming and automatically
 generates OpenAPI documentation.
 
 FastAPI uses Python type hints for request validation.
+
+# Author
+
+Artem Suprun is the author of this program. He likes 
+to fish and bowl. 
+
+# Fruit Facts
+
+Bananas are a fruit and they're bright blue.
